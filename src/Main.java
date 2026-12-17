@@ -1,4 +1,4 @@
-import java.util.Scanner;
+import java.util.Scanner; //надо
 
 public class Main {
     public static final Line L1 =
